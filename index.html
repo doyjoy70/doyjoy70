@@ -459,11 +459,14 @@ body.nav-open .drawer{transform:translateX(0);visibility:visible}
 
 /* ---------- 프로그램 ---------- */
 .program-badge{
-  display:inline-flex;flex-direction:column;align-items:flex-start;gap:3px;
+  display:flex;align-items:center;gap:8px;
+  width:fit-content;margin:0 auto 18px;
   font-weight:800;color:#1d6f8c;line-height:1.35;
   background:rgba(56,189,248,.12);border:1px solid rgba(56,189,248,.25);
-  padding:10px 16px;border-radius:16px;margin-bottom:18px;
+  padding:10px 16px;border-radius:16px;
 }
+.program-badge .badge-icon{font-size:1rem;line-height:1;color:#2b7a93;opacity:.9;flex:0 0 auto}
+.program-badge .badge-lines{display:flex;flex-direction:column;align-items:flex-start;gap:3px}
 .program-badge .badge-line{display:block;white-space:nowrap;word-break:keep-all}
 .program-badge .badge-line:first-child{font-size:1rem}
 .program-badge .badge-line + .badge-line{font-size:.9rem;font-weight:700;color:#2b7a93}
@@ -1007,8 +1010,11 @@ body.nav-open .drawer{transform:translateX(0);visibility:visible}
     </div>
 
     <span class="program-badge">
-      <span class="badge-line">⏱ 시간 지정 핵심 체험 3종</span>
-      <span class="badge-line">회차마다 정해진 시간에 진행</span>
+      <span class="badge-icon" aria-hidden="true">⏱</span>
+      <span class="badge-lines">
+        <span class="badge-line">시간 지정 핵심 체험 3종</span>
+        <span class="badge-line">회차마다 정해진 시간에 진행</span>
+      </span>
     </span>
     <div class="program-grid">
       <article class="program">
