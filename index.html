@@ -417,6 +417,14 @@ body.nav-open .drawer{transform:translateX(0);visibility:visible}
   content:"";width:5px;height:5px;border-radius:50%;
   background:var(--blue);box-shadow:0 0 8px rgba(56,189,248,.9);flex:none;
 }
+.hero-chips li.chip-accent{
+  color:#ffe9a8;
+  background:rgba(251,191,36,.13);
+  border-color:rgba(251,191,36,.4);
+}
+.hero-chips li.chip-accent::before{
+  background:var(--amber);box-shadow:0 0 8px rgba(251,191,36,.9);
+}
 
 /* ---------- 소개 ---------- */
 .about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,4.5vw,56px);align-items:start}
@@ -776,6 +784,46 @@ body.nav-open .drawer{transform:translateX(0);visibility:visible}
   .insta-banner{padding:22px 20px}
   .btn--insta{width:100%;justify-content:center}
 }
+
+/* ---------- 겨울방학 공지 배너 ---------- */
+.notice-section{padding:clamp(20px,3.4vw,32px) clamp(20px,4vw,28px) 0}
+.notice-banner{
+  position:relative;overflow:hidden;
+  max-width:var(--max);margin:0 auto;
+  display:flex;align-items:flex-start;gap:clamp(14px,2.4vw,22px);
+  padding:clamp(22px,3.4vw,30px) clamp(22px,3.6vw,38px);
+  border-radius:var(--radius);
+  background:linear-gradient(125deg,#f6f4ff 0%,#eef4ff 52%,#f1fbff 100%);
+  border:1px solid rgba(139,92,246,.18);
+  box-shadow:var(--shadow-sm);
+}
+.notice-banner::before{
+  content:"";position:absolute;left:0;top:0;bottom:0;width:5px;
+  background:linear-gradient(180deg,var(--violet),var(--blue));
+}
+.notice-icon{
+  width:48px;height:48px;border-radius:14px;flex:none;
+  display:grid;place-items:center;font-size:1.35rem;
+  background:linear-gradient(140deg,rgba(139,92,246,.16),rgba(56,189,248,.18));
+  border:1px solid rgba(139,92,246,.18);
+}
+.notice-body{min-width:0}
+.notice-kicker{
+  font-size:.74rem;font-weight:800;letter-spacing:.08em;
+  color:#6d54d6;margin:0 0 6px;
+}
+.notice-title{
+  font-size:clamp(1.08rem,2.3vw,1.35rem);font-weight:800;line-height:1.35;
+  color:var(--ink);margin:0 0 8px;
+}
+.notice-desc{
+  margin:0;color:var(--ink-soft);
+  font-size:clamp(.9rem,1.5vw,1rem);line-height:1.68;
+}
+@media(max-width:640px){
+  .notice-banner{flex-direction:column;gap:14px;padding:20px 20px 22px}
+  .notice-icon{width:42px;height:42px;border-radius:12px;font-size:1.2rem}
+}
 </style>
 </head>
 <body>
@@ -871,11 +919,24 @@ body.nav-open .drawer{transform:translateX(0);visibility:visible}
     </div>
 
     <ul class="hero-chips">
+      <li class="chip-accent">겨울방학 평일 오픈 (12.25~1.10)</li>
       <li>2026.9.5 ~ 2027.3.1</li>
       <li>주말·공휴일 10:00 ~ 18:00</li>
       <li>2시간 회차제 (10·12·14·16시)</li>
       <li>아가들이 놀아요 공간</li>
     </ul>
+  </div>
+</section>
+
+<!-- ===================== 겨울방학 공지 배너 ===================== -->
+<section class="notice-section" id="notice" aria-label="겨울방학 운영 안내">
+  <div class="notice-banner">
+    <div class="notice-icon" aria-hidden="true">❄️</div>
+    <div class="notice-body">
+      <p class="notice-kicker">겨울방학 안내</p>
+      <h2 class="notice-title">겨울방학 평일도 문 열어요! (12.25 ~ 1.10)</h2>
+      <p class="notice-desc">주말·공휴일뿐 아니라 겨울방학 기간에는 평일에도 운영합니다. 날짜별 회차와 잔여석은 위 '네이버 예약하기'에서 확인하세요.</p>
+    </div>
   </div>
 </section>
 
